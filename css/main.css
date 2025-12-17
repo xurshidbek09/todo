@@ -1,0 +1,17 @@
+body{
+    background-image: url("../images/bg.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: blur(5px);
+}
+.wrapper{
+    width: 600px;
+    height: 100vh;
+    margin: 0 auto;
+    background-image: url("../images/bg.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-left: 1px solid green;
+    border-right: 1px solid green;
+
+}
